@@ -11,7 +11,7 @@
 | 作品 | 状態 | ダウンロード |
 |---|---|---|
 | [Silent Storm](https://higesho.github.io/silentstorm-ja/silentstorm/)（サイレントストーム） | 公開中 | [SilentStorm_JP.zip](https://github.com/higesho/silentstorm-ja/releases/tag/silentstorm-v1.0) |
-| Silent Storm: Sentinels（サイレントストーム：センチネル） | 準備中 | |
+| [Silent Storm: Sentinels](https://higesho.github.io/silentstorm-ja/sentinels/)（サイレントストーム：センチネル） | 公開中 | [SilentStormSentinels_JP.zip](https://github.com/higesho/silentstorm-ja/releases/tag/sentinels-v1.0) |
 
 入れ方と外し方は、サイトをご覧ください。
 パッチは、ゲームのファイルを書き換えません。配布物には原作のプログラムやデータは入っていません。
